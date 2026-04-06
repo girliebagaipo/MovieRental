@@ -1,0 +1,875 @@
+[
+    {
+      "id": 1,
+      "img": "tt0080684",
+      "awards": "Won 1 Oscar. Another 15 wins & 18 nominations.",
+      "director": "Irvin Kershner",
+      "title": "Star Wars: Episode V - The Empire Strikes Back",
+      "genre": "Action, Adventure, Fantasy",
+      "actors": "Mark Hamill, Harrison Ford, Carrie Fisher, Billy Dee Williams"
+    },
+    {
+      "id": 2,
+      "img": "tt0081562",
+      "awards": "1 nomination.",
+      "director": "Sidney Poitier",
+      "title": "Stir Crazy",
+      "genre": "Comedy, Crime",
+      "actors": "Gene Wilder, Richard Pryor, Georg Stanford Brown, JoBeth Williams"
+    },
+    {
+      "id": 3,
+      "img": "tt0080339",
+      "awards": "Nominated for 1 Golden Globe. Another 2 wins & 6 nominations.",
+      "director": "Jim Abrahams, David Zucker, Jerry Zucker",
+      "title": "Airplane!",
+      "genre": "Comedy",
+      "actors": "Kareem Abdul-Jabbar, Lloyd Bridges, Peter Graves, Julie Hagerty"
+    },
+    {
+      "id": 4,
+      "img": "tt0080377",
+      "awards": "1 win.",
+      "director": "Buddy Van Horn",
+      "title": "Any Which Way You Can",
+      "genre": "Action, Comedy",
+      "actors": "Clint Eastwood, Sondra Locke, Geoffrey Lewis, William Smith"
+    },
+    {
+      "id": 5,
+      "img": "tt0081375",
+      "awards": "Nominated for 3 Oscars. Another 1 win & 3 nominations.",
+      "director": "Howard Zieff",
+      "title": "Private Benjamin",
+      "genre": "Comedy, War",
+      "actors": "Goldie Hawn, Eileen Brennan, Armand Assante, Robert Webber"
+    },
+    {
+      "id": 6,
+      "img": "tt0080549",
+      "awards": "Won 1 Oscar. Another 8 wins & 13 nominations.",
+      "director": "Michael Apted",
+      "title": "Coal Miner's Daughter",
+      "genre": "Biography, Drama, Music",
+      "actors": "Sissy Spacek, Tommy Lee Jones, Levon Helm, Phyllis Boyens"
+    },
+    {
+      "id": 7,
+      "img": "tt0081529",
+      "awards": "1 win & 4 nominations.",
+      "director": "Hal Needham",
+      "title": "Smokey and the Bandit II",
+      "genre": "Action, Comedy",
+      "actors": "Burt Reynolds, Jackie Gleason, Jerry Reed, Dom DeLuise"
+    },
+    {
+      "id": 8,
+      "img": "tt0080453",
+      "awards": "Nominated for 1 Oscar. Another 3 wins & 7 nominations.",
+      "director": "Randal Kleiser",
+      "title": "The Blue Lagoon",
+      "genre": "Adventure, Drama, Romance",
+      "actors": "Brooke Shields, Christopher Atkins, Leo McKern, William Daniels"
+    },
+    {
+      "id": 9,
+      "img": "tt0080455",
+      "awards": "1 win.",
+      "director": "John Landis",
+      "title": "The Blues Brothers",
+      "genre": "Action, Comedy, Crime",
+      "actors": "John Belushi, Dan Aykroyd, James Brown, Cab Calloway"
+    },
+    {
+      "id": 10,
+      "img": "tt0081283",
+      "awards": "Won 4 Oscars. Another 15 wins & 14 nominations.",
+      "director": "Robert Redford",
+      "title": "Ordinary People",
+      "genre": "Drama",
+      "actors": "Donald Sutherland, Mary Tyler Moore, Judd Hirsch, Timothy Hutton"
+    },
+    {
+      "id": 11,
+      "img": "tt0081353",
+      "awards": "3 wins & 4 nominations.",
+      "director": "Robert Altman",
+      "title": "Popeye",
+      "genre": "Adventure, Comedy, Family",
+      "actors": "Robin Williams, Shelley Duvall, Ray Walston, Paul Dooley"
+    },
+    {
+      "id": 12,
+      "img": "tt0081696",
+      "awards": "Nominated for 2 Golden Globes. Another 4 nominations.",
+      "director": "James Bridges",
+      "title": "Urban Cowboy",
+      "genre": "Drama, Romance, Western",
+      "actors": "John Travolta, Debra Winger, Scott Glenn, Madolyn Smith Osborne"
+    },
+    {
+      "id": 13,
+      "img": "tt0081505",
+      "awards": "3 wins & 5 nominations.",
+      "director": "Stanley Kubrick",
+      "title": "The Shining",
+      "genre": "Drama, Horror",
+      "actors": "Jack Nicholson, Shelley Duvall, Danny Lloyd, Scatman Crothers"
+    },
+    {
+      "id": 14,
+      "img": "tt0081480",
+      "awards": "1 nomination.",
+      "director": "Jay Sandrich",
+      "title": "Seems Like Old Times",
+      "genre": "Comedy, Romance",
+      "actors": "Goldie Hawn, Chevy Chase, Charles Grodin, Robert Guillaume"
+    },
+    {
+      "id": 15,
+      "img": "tt0080520",
+      "awards": "1 nomination.",
+      "director": "Tommy Chong",
+      "title": "Cheech and Chong's Next Movie",
+      "genre": "Comedy, Crime, Sci-Fi",
+      "actors": "Cheech Marin, Tommy Chong, Evelyn Guerrero, Betty Kennedy"
+    },
+    {
+      "id": 16,
+      "img": "tt0080487",
+      "awards": "1 nomination.",
+      "director": "Harold Ramis",
+      "title": "Caddyshack",
+      "genre": "Comedy, Sport",
+      "actors": "Chevy Chase, Rodney Dangerfield, Ted Knight, Michael O'Keefe"
+    },
+    {
+      "id": 17,
+      "img": "tt0080474",
+      "awards": "Nominated for 1 Oscar. Another 1 win.",
+      "director": "Stuart Rosenberg",
+      "title": "Brubaker",
+      "genre": "Drama",
+      "actors": "Robert Redford, Yaphet Kotto, Jane Alexander, Murray Hamilton"
+    },
+    {
+      "id": 18,
+      "img": "tt0081060",
+      "awards": "1 nomination.",
+      "director": "Ron Maxwell",
+      "title": "Little Darlings",
+      "genre": "Comedy, Drama",
+      "actors": "Tatum O'Neal, Kristy McNichol, Armand Assante, Matt Dillon"
+    },
+    {
+      "id": 19,
+      "img": "tt0080661",
+      "awards": "Nominated for 1 Golden Globe. Another 1 win & 9 nominations.",
+      "director": "Brian De Palma",
+      "title": "Dressed to Kill",
+      "genre": "Mystery, Thriller",
+      "actors": "Michael Caine, Angie Dickinson, Nancy Allen, Keith Gordon"
+    },
+    {
+      "id": 20,
+      "img": "tt0080948",
+      "awards": "Nominated for 3 Golden Globes. Another 3 wins & 7 nominations.",
+      "director": "Richard Fleischer",
+      "title": "The Jazz Singer",
+      "genre": "Drama, Music, Romance",
+      "actors": "Neil Diamond, Laurence Olivier, Lucie Arnaz, Catlin Adams"
+    },
+    {
+      "id": 21,
+      "img": "tt0080745",
+      "awards": "Nominated for 2 BAFTA Film Awards. Another 2 wins & 9 nominations.",
+      "director": "Mike Hodges",
+      "title": "Flash Gordon",
+      "genre": "Action, Adventure, Sci-Fi",
+      "actors": "Sam J. Jones, Melody Anderson, Max von Sydow, Topol"
+    },
+    {
+      "id": 22,
+      "img": "tt0080678",
+      "awards": "Nominated for 8 Oscars. Another 10 wins & 14 nominations.",
+      "director": "David Lynch",
+      "title": "The Elephant Man",
+      "genre": "Biography, Drama",
+      "actors": "Anthony Hopkins, John Hurt, Anne Bancroft, John Gielgud"
+    },
+    {
+      "id": 23,
+      "img": "tt0080472",
+      "awards": "1 nomination.",
+      "director": "Clint Eastwood",
+      "title": "Bronco Billy",
+      "genre": "Action, Adventure, Comedy",
+      "actors": "Clint Eastwood, Sondra Locke, Geoffrey Lewis, Scatman Crothers"
+    },
+    {
+      "id": 24,
+      "img": "tt0081398",
+      "awards": "Won 2 Oscars. Another 23 wins & 24 nominations.",
+      "director": "Martin Scorsese",
+      "title": "Raging Bull",
+      "genre": "Biography, Drama, Sport",
+      "actors": "Robert De Niro, Cathy Moriarty, Joe Pesci, Frank Vincent"
+    },
+    {
+      "id": 25,
+      "img": "tt0081777",
+      "awards": "1 win & 9 nominations.",
+      "director": "Robert Greenwald",
+      "title": "Xanadu",
+      "genre": "Fantasy, Musical, Romance",
+      "actors": "Olivia Newton-John, Gene Kelly, Michael Beck, James Sloyan"
+    },
+    {
+      "id": 26,
+      "img": "tt0080365",
+      "awards": "N/A",
+      "director": "Paul Schrader",
+      "title": "American Gigolo",
+      "genre": "Crime, Drama, Mystery",
+      "actors": "Richard Gere, Lauren Hutton, Hector Elizondo, Nina van Pallandt"
+    },
+    {
+      "id": 27,
+      "img": "tt0081207",
+      "awards": "1 win & 2 nominations.",
+      "director": "Tony Bill",
+      "title": "My Bodyguard",
+      "genre": "Comedy, Drama, Family",
+      "actors": "Chris Makepeace, Adam Baldwin, Matt Dillon, Paul Quandt"
+    },
+    {
+      "id": 28,
+      "img": "tt0080749",
+      "awards": "1 win & 2 nominations.",
+      "director": "John Carpenter",
+      "title": "The Fog",
+      "genre": "Fantasy, Horror",
+      "actors": "Adrienne Barbeau, Jamie Lee Curtis, Janet Leigh, John Houseman"
+    },
+    {
+      "id": 29,
+      "img": "tt0080360",
+      "awards": "Nominated for 2 Oscars. Another 1 win & 5 nominations.",
+      "director": "Ken Russell",
+      "title": "Altered States",
+      "genre": "Horror, Sci-Fi, Thriller",
+      "actors": "William Hurt, Blair Brown, Bob Balaban, Charles Haid"
+    },
+    {
+      "id": 30,
+      "img": "tt0080569",
+      "awards": "5 nominations.",
+      "director": "William Friedkin",
+      "title": "Cruising",
+      "genre": "Crime, Mystery, Thriller",
+      "actors": "Al Pacino, Paul Sorvino, Karen Allen, Richard Cox"
+    },
+    {
+      "id": 31,
+      "img": "tt0081259",
+      "awards": "N/A",
+      "director": "Eric Karson",
+      "title": "The Octagon",
+      "genre": "Action, Drama, Romance",
+      "actors": "Chuck Norris, Karen Carlson, Lee Van Cleef, Art Hindle"
+    },
+    {
+      "id": 32,
+      "img": "tt0080888",
+      "awards": "Nominated for 1 Oscar. Another 1 win & 1 nomination.",
+      "director": "Jerry Schatzberg",
+      "title": "Honeysuckle Rose",
+      "genre": "Music, Romance, Drama",
+      "actors": "Willie Nelson, Dyan Cannon, Amy Irving, Slim Pickens"
+    },
+    {
+      "id": 33,
+      "img": "tt0080861",
+      "awards": "2 nominations.",
+      "director": "Vincent McEveety",
+      "title": "Herbie Goes Bananas",
+      "genre": "Adventure, Comedy, Family",
+      "actors": "Cloris Leachman, Charles Martin Smith, John Vernon, Stephen W. Burns"
+    },
+    {
+      "id": 34,
+      "img": "tt0081439",
+      "awards": "N/A",
+      "director": "Don Siegel, Peter R. Hunt",
+      "title": "Rough Cut",
+      "genre": "Adventure, Comedy, Crime",
+      "actors": "Burt Reynolds, Lesley-Anne Down, David Niven, Timothy West"
+    },
+    {
+      "id": 35,
+      "img": "tt0080736",
+      "awards": "1 win & 2 nominations.",
+      "director": "Don Taylor",
+      "title": "The Final Countdown",
+      "genre": "Action, Sci-Fi",
+      "actors": "Kirk Douglas, Martin Sheen, Katharine Ross, James Farentino"
+    },
+    {
+      "id": 36,
+      "img": "tt0080907",
+      "awards": "1 win.",
+      "director": "Buzz Kulik",
+      "title": "The Hunter",
+      "genre": "Action, Biography, Comedy",
+      "actors": "Steve McQueen, Eli Wallach, Kathryn Harrold, LeVar Burton"
+    },
+    {
+      "id": 37,
+      "img": "tt0080863",
+      "awards": "N/A",
+      "director": "Martin Davidson",
+      "title": "Hero at Large",
+      "genre": "Comedy, Romance",
+      "actors": "John Ritter, Anne Archer, Bert Convy, Kevin McCarthy"
+    },
+    {
+      "id": 38,
+      "img": "tt0081071",
+      "awards": "1 win & 1 nomination.",
+      "director": "Walter Hill",
+      "title": "The Long Riders",
+      "genre": "Western",
+      "actors": "David Carradine, Keith Carradine, Robert Carradine, James Keach"
+    },
+    {
+      "id": 39,
+      "img": "tt0080739",
+      "awards": "2 nominations.",
+      "director": "Buck Henry",
+      "title": "First Family",
+      "genre": "Comedy",
+      "actors": "Gilda Radner, Bob Newhart, Madeline Kahn, Richard Benjamin"
+    },
+    {
+      "id": 40,
+      "img": "tt0081383",
+      "awards": "2 nominations.",
+      "director": "Paul Lynch",
+      "title": "Prom Night",
+      "genre": "Horror, Romance",
+      "actors": "Leslie Nielsen, Jamie Lee Curtis, Casey Stevens, Anne-Marie Martin"
+    },
+    {
+      "id": 41,
+      "img": "tt0081249",
+      "awards": "1 nomination.",
+      "director": "Clive Donner",
+      "title": "The Nude Bomb",
+      "genre": "Comedy, Crime, Mystery",
+      "actors": "Don Adams, Sylvia Kristel, Rhonda Fleming, Dana Elcar"
+    },
+    {
+      "id": 42,
+      "img": "tt0081268",
+      "awards": "1 win & 3 nominations.",
+      "director": "Gilbert Cates",
+      "title": "Oh, God! Book II",
+      "genre": "Comedy, Fantasy",
+      "actors": "George Burns, Suzanne Pleshette, David Birney, Louanne"
+    },
+    {
+      "id": 43,
+      "img": "tt0080556",
+      "awards": "Nominated for 2 Oscars. Another 3 nominations.",
+      "director": "Joel Oliansky",
+      "title": "The Competition",
+      "genre": "Drama, Romance, Music",
+      "actors": "Richard Dreyfuss, Amy Irving, Lee Remick, Sam Wanamaker"
+    },
+    {
+      "id": 44,
+      "img": "tt0081751",
+      "awards": "N/A",
+      "director": "Gary Weis",
+      "title": "Wholly Moses!",
+      "genre": "Comedy, Fantasy, History",
+      "actors": "Dudley Moore, Laraine Newman, James Coco, Paul Sand"
+    },
+    {
+      "id": 45,
+      "img": "tt0081032",
+      "awards": "N/A",
+      "director": "Gilbert Cates",
+      "title": "The Last Married Couple in America",
+      "genre": "Comedy",
+      "actors": "George Segal, Natalie Wood, Richard Benjamin, Valerie Harper"
+    },
+    {
+      "id": 46,
+      "img": "tt0081698",
+      "awards": "1 nomination.",
+      "director": "Robert Zemeckis",
+      "title": "Used Cars",
+      "genre": "Comedy",
+      "actors": "Kurt Russell, Jack Warden, Gerrit Graham, Frank McRae"
+    },
+    {
+      "id": 47,
+      "img": "tt0081163",
+      "awards": "2 nominations.",
+      "director": "Guy Hamilton",
+      "title": "The Mirror Crack'd",
+      "genre": "Crime, Mystery, Thriller",
+      "actors": "Angela Lansbury, Wendy Morgan, Margaret Courtenay, Charles Gray"
+    },
+    {
+      "id": 48,
+      "img": "tt0081031",
+      "awards": "4 nominations.",
+      "director": "Charles Jarrott",
+      "title": "The Last Flight of Noah's Ark",
+      "genre": "Adventure, Family",
+      "actors": "Elliott Gould, Genevieve Bujold, Ricky Schroder, Vincent Gardenia"
+    },
+    {
+      "id": 49,
+      "img": "tt0080731",
+      "awards": "2 wins & 3 nominations.",
+      "director": "Piers Haggard, Richard Quine, Peter Sellers",
+      "title": "The Fiendish Plot of Dr. Fu Manchu",
+      "genre": "Comedy",
+      "actors": "Peter Sellers, Helen Mirren, David Tomlinson, Sid Caesar"
+    },
+    {
+      "id": 50,
+      "img": "tt0081554",
+      "awards": "1 nomination.",
+      "director": "Woody Allen",
+      "title": "Stardust Memories",
+      "genre": "Comedy, Drama",
+      "actors": "Woody Allen, Charlotte Rampling, Jessica Harper, Marie-Christine Barrault"
+    },
+    {
+      "id": 51,
+      "img": "tt0080881",
+      "awards": "N/A",
+      "director": "Floyd Mutrux",
+      "title": "The Hollywood Knights",
+      "genre": "Comedy",
+      "actors": "Julius Averitt, Steve Ballard, Phil Berle, Mike Binder"
+    },
+    {
+      "id": 52,
+      "img": "tt0081485",
+      "awards": "N/A",
+      "director": "Bill Persky",
+      "title": "Serial",
+      "genre": "Comedy",
+      "actors": "Martin Mull, Tuesday Weld, Jennifer McAllister, Sam Chew Jr."
+    },
+    {
+      "id": 53,
+      "img": "tt0081534",
+      "awards": "Nominated for 1 Oscar. Another 6 wins & 3 nominations.",
+      "director": "Jeannot Szwarc",
+      "title": "Somewhere in Time",
+      "genre": "Drama, Fantasy, Romance",
+      "actors": "Christopher Reeve, Jane Seymour, Christopher Plummer, Teresa Wright"
+    },
+    {
+      "id": 54,
+      "img": "tt0081656",
+      "awards": "Nominated for 1 Oscar. Another 2 wins & 13 nominations.",
+      "director": "Bob Clark",
+      "title": "Tribute",
+      "genre": "Comedy, Drama",
+      "actors": "Jack Lemmon, Robby Benson, Lee Remick, Colleen Dewhurst"
+    },
+    {
+      "id": 55,
+      "img": "tt0079285",
+      "awards": "5 nominations.",
+      "director": "Stanley Donen, John Barry",
+      "title": "Saturn 3",
+      "genre": "Adventure, Sci-Fi, Thriller",
+      "actors": "Farrah Fawcett, Kirk Douglas, Harvey Keitel"
+    },
+    {
+      "id": 56,
+      "img": "tt0080754",
+      "awards": "Nominated for 1 Oscar. Another 6 nominations.",
+      "director": "John G. Avildsen",
+      "title": "The Formula",
+      "genre": "Crime, Thriller",
+      "actors": "George C. Scott, Marlon Brando, Marthe Keller, John Gielgud"
+    },
+    {
+      "id": 57,
+      "img": "tt0080402",
+      "awards": "1 nomination.",
+      "director": "Mike Newell",
+      "title": "The Awakening",
+      "genre": "Horror",
+      "actors": "Charlton Heston, Susannah York, Jill Townsend, Stephanie Zimbalist"
+    },
+    {
+      "id": 58,
+      "img": "tt0080724",
+      "awards": "1 win & 2 nominations.",
+      "director": "Anne Bancroft",
+      "title": "Fatso",
+      "genre": "Comedy, Drama, Romance",
+      "actors": "Dom DeLuise, Anne Bancroft, Ron Carey, Candice Azzara"
+    },
+    {
+      "id": 59,
+      "img": "tt0080756",
+      "awards": "2 nominations.",
+      "director": "Adrian Lyne",
+      "title": "Foxes",
+      "genre": "Drama",
+      "actors": "Jodie Foster, Cherie Currie, Marilyn Kagan, Kandice Stroh"
+    },
+    {
+      "id": 60,
+      "img": "tt0080437",
+      "awards": "2 wins & 1 nomination.",
+      "director": "Samuel Fuller",
+      "title": "The Big Red One",
+      "genre": "Drama, War",
+      "actors": "Lee Marvin, Mark Hamill, Robert Carradine, Bobby Di Cicco"
+    },
+    {
+      "id": 61,
+      "img": "tt0081568",
+      "awards": "Nominated for 3 Oscars. Another 4 wins & 8 nominations.",
+      "director": "Richard Rush",
+      "title": "The Stunt Man",
+      "genre": "Action, Comedy, Drama",
+      "actors": "Peter O'Toole, Steve Railsback, Barbara Hershey, Allen Garfield"
+    },
+    {
+      "id": 62,
+      "img": "tt0081748",
+      "awards": "N/A",
+      "director": "Art Linson",
+      "title": "Where the Buffalo Roam",
+      "genre": "Biography, Comedy",
+      "actors": "Peter Boyle, Bill Murray, Bruno Kirby, Rene Auberjonois"
+    },
+    {
+      "id": 63,
+      "img": "tt0080808",
+      "awards": "N/A",
+      "director": "Chuck Barris",
+      "title": "The Gong Show Movie",
+      "genre": "Comedy",
+      "actors": "Robin Altman, Chuck Barris, Brian O'Mullin, Jack Bernardi"
+    },
+    {
+      "id": 64,
+      "img": "tt0081184",
+      "awards": "1 nomination.",
+      "director": "Kevin Connor",
+      "title": "Motel Hell",
+      "genre": "Comedy, Horror, Thriller",
+      "actors": "Rory Calhoun, Paul Linke, Nancy Parsons, Nina Axelrod"
+    },
+    {
+      "id": 65,
+      "img": "tt0081063",
+      "awards": "1 nomination.",
+      "director": "Walter Bernstein",
+      "title": "Little Miss Marker",
+      "genre": "Comedy, Drama, Romance",
+      "actors": "Walter Matthau, Julie Andrews, Tony Curtis, Bob Newhart"
+    },
+    {
+      "id": 66,
+      "img": "tt0081269",
+      "awards": "N/A",
+      "director": "Joe Camp",
+      "title": "Oh Heavenly Dog",
+      "genre": "Comedy, Crime, Fantasy",
+      "actors": "Chevy Chase, Benjean, Jane Seymour, Omar Sharif"
+    },
+    {
+      "id": 67,
+      "img": "tt0080634",
+      "awards": "N/A",
+      "director": "Michael Ritchie",
+      "title": "Divine Madness",
+      "genre": "Documentary, Comedy, Music",
+      "actors": "Bette Midler, Jocelyn Brown, Ula Hedwig, Diva Gray"
+    },
+    {
+      "id": 68,
+      "img": "tt0080850",
+      "awards": "N/A",
+      "director": "Armand Mastroianni",
+      "title": "He Knows You're Alone",
+      "genre": "Horror, Thriller",
+      "actors": "Don Scardino, Caitlin O'Heaney, Elizabeth Kemp, Tom Rolfing"
+    },
+    {
+      "id": 69,
+      "img": "tt0080550",
+      "awards": "2 nominations.",
+      "director": "Joseph Sargent",
+      "title": "Coast to Coast",
+      "genre": "Comedy, Drama, Romance",
+      "actors": "Dyan Cannon, Robert Blake, Quinn K. Redeker, Michael Lerner"
+    },
+    {
+      "id": 70,
+      "img": "tt0081758",
+      "awards": "N/A",
+      "director": "Paul Mazursky",
+      "title": "Willie & Phil",
+      "genre": "Comedy, Drama, Romance",
+      "actors": "Michael Ontkean, Margot Kidder, Ray Sharkey, Jan Miner"
+    },
+    {
+      "id": 71,
+      "img": "tt0081150",
+      "awards": "Won 2 Oscars. Another 15 wins & 9 nominations.",
+      "director": "Jonathan Demme",
+      "title": "Melvin and Howard",
+      "genre": "Comedy, Drama",
+      "actors": "Jason Robards, Paul Le Mat, Elizabeth Cheshire, Mary Steenburgen"
+    },
+    {
+      "id": 72,
+      "img": "tt0081433",
+      "awards": "1 win & 1 nomination.",
+      "director": "Alan Rudolph",
+      "title": "Roadie",
+      "genre": "Comedy, Musical",
+      "actors": "Meat Loaf, Kaki Hunter, Art Carney, Gailard Sartain"
+    },
+    {
+      "id": 73,
+      "img": "tt0080798",
+      "awards": "Nominated for 1 Oscar. Another 4 wins & 2 nominations.",
+      "director": "John Cassavetes",
+      "title": "Gloria",
+      "genre": "Crime, Drama, Thriller",
+      "actors": "Julie Carmen, Tony Knesich, Gregory Cleghorne, Buck Henry"
+    },
+    {
+      "id": 74,
+      "img": "tt0080979",
+      "awards": "Nominated for 2 Oscars. Another 20 wins & 3 nominations.",
+      "director": "Akira Kurosawa",
+      "title": "Kagemusha",
+      "genre": "Drama, History, War",
+      "actors": "Tatsuya Nakadai, Tsutomu Yamazaki, Ken'ichi Hagiwara, Jinpachi Nezu"
+    },
+    {
+      "id": 75,
+      "img": "tt0081414",
+      "awards": "Nominated for 2 Oscars. Another 3 wins & 6 nominations.",
+      "director": "Daniel Petrie",
+      "title": "Resurrection",
+      "genre": "Drama, Fantasy",
+      "actors": "Ellen Burstyn, Sam Shepard, Richard Farnsworth, Roberts Blossom"
+    },
+    {
+      "id": 76,
+      "img": "tt0080868",
+      "awards": "N/A",
+      "director": "James Caan",
+      "title": "Hide in Plain Sight",
+      "genre": "Drama",
+      "actors": "James Caan, Jill Eikenberry, Robert Viharo, Joe Grifasi"
+    },
+    {
+      "id": 77,
+      "img": "tt0081747",
+      "awards": "N/A",
+      "director": "James Goldstone",
+      "title": "When Time Ran Out...",
+      "genre": "Action, Adventure, Drama",
+      "actors": "Paul Newman, Jacqueline Bisset, William Holden, Edward Albert"
+    },
+    {
+      "id": 78,
+      "img": "tt0080855",
+      "awards": "Nominated for 1 Oscar. Another 2 wins & 8 nominations.",
+      "director": "Michael Cimino",
+      "title": "Heaven's Gate",
+      "genre": "Adventure, Drama, Western",
+      "actors": "Kris Kristofferson, Christopher Walken, John Hurt, Sam Waterston"
+    },
+    {
+      "id": 79,
+      "img": "tt0081159",
+      "awards": "N/A",
+      "director": "Michael Nankin, David Wechter",
+      "title": "Midnight Madness",
+      "genre": "Family, Comedy",
+      "actors": "David Naughton, Debra Clinger, David Damas, Michael J. Fox"
+    },
+    {
+      "id": 80,
+      "img": "tt0081080",
+      "awards": "N/A",
+      "director": "Jack Smight",
+      "title": "Loving Couples",
+      "genre": "Comedy",
+      "actors": "Shirley MacLaine, James Coburn, Susan Sarandon, Stephen Collins"
+    },
+    {
+      "id": 81,
+      "img": "tt0080913",
+      "awards": "Won 1 Golden Globe. Another 2 nominations.",
+      "director": "Taylor Hackford",
+      "title": "The Idolmaker",
+      "genre": "Biography, Drama, Music",
+      "actors": "Ray Sharkey, Tovah Feldshuh, Peter Gallagher, Paul Land"
+    },
+    {
+      "id": 82,
+      "img": "tt0080442",
+      "awards": "1 win.",
+      "director": "Harold Becker",
+      "title": "The Black Marble",
+      "genre": "Crime, Romance, Comedy",
+      "actors": "Robert Foxworth, Paula Prentiss, Harry Dean Stanton, Barbara Babcock"
+    },
+    {
+      "id": 83,
+      "img": "tt0080790",
+      "awards": "N/A",
+      "director": "Mike Nichols, Lorne Michaels",
+      "title": "Gilda Live",
+      "genre": "Comedy, Documentary",
+      "actors": "Gilda Radner, Don Novello, Paul Shaffer, Nils Nichols"
+    },
+    {
+      "id": 84,
+      "img": "tt0081759",
+      "awards": "6 nominations.",
+      "director": "Gordon Willis",
+      "title": "Windows",
+      "genre": "Drama, Thriller",
+      "actors": "Talia Shire, Joe Cortese, Elizabeth Ashley, Kay Medford"
+    },
+    {
+      "id": 85,
+      "img": "tt0080975",
+      "awards": "1 win & 1 nomination.",
+      "director": "Sidney Lumet",
+      "title": "Just Tell Me What You Want",
+      "genre": "Comedy, Romance",
+      "actors": "Ali MacGraw, Alan King, Myrna Loy, Keenan Wynn"
+    },
+    {
+      "id": 86,
+      "img": "tt0080461",
+      "awards": "N/A",
+      "director": "Bill Melendez, Phil Roman",
+      "title": "Bon Voyage, Charlie Brown (and Don't Come Back!!)",
+      "genre": "Animation, Comedy, Family",
+      "actors": "Daniel Anderson, Scott Beach, Casey Carlson, Debbie Muller"
+    },
+    {
+      "id": 87,
+      "img": "tt0080500",
+      "awards": "N/A",
+      "director": "Robert Kaylor",
+      "title": "Carny",
+      "genre": "Drama",
+      "actors": "Gary Busey, Jodie Foster, Robbie Robertson, Meg Foster"
+    },
+    {
+      "id": 88,
+      "img": "tt0081753",
+      "awards": "2 nominations.",
+      "director": "Larry Peerce",
+      "title": "Why Would I Lie?",
+      "genre": "Comedy, Drama",
+      "actors": "Treat Williams, Lisa Eichhorn, Gabriel Macht, Susan Heldfond"
+    },
+    {
+      "id": 89,
+      "img": "tt0081235",
+      "awards": "N/A",
+      "director": "Herbert Ross",
+      "title": "Nijinsky",
+      "genre": "Biography, Drama, Music",
+      "actors": "Alan Bates, George De La Pena, Leslie Browne, Alan Badel"
+    },
+    {
+      "id": 90,
+      "img": "tt0080854",
+      "awards": "N/A",
+      "director": "John Byrum",
+      "title": "Heart Beat",
+      "genre": "Drama",
+      "actors": "Nick Nolte, Sissy Spacek, John Heard, Ray Sharkey"
+    },
+    {
+      "id": 91,
+      "img": "tt0081280",
+      "awards": "1 nomination.",
+      "director": "Robert M. Young",
+      "title": "One-Trick Pony",
+      "genre": "Drama",
+      "actors": "Paul Simon, Blair Brown, Rip Torn, Joan Hackett"
+    },
+    {
+      "id": 92,
+      "img": "tt0081625",
+      "awards": "N/A",
+      "director": "Michael Pressman",
+      "title": "Those Lips, Those Eyes",
+      "genre": "Comedy, Romance",
+      "actors": "Frank Langella, Glynnis O'Connor, Tom Hulce, Jerry Stiller"
+    },
+    {
+      "id": 93,
+      "img": "tt0081528",
+      "awards": "N/A",
+      "director": "Rob Cohen",
+      "title": "A Small Circle of Friends",
+      "genre": "Drama",
+      "actors": "Brad Davis, Karen Allen, Jameson Parker, Shelley Long"
+    },
+    {
+      "id": 94,
+      "img": "tt0081044",
+      "awards": "N/A",
+      "director": "Jerry Paris",
+      "title": "Leo and Loree",
+      "genre": "Romance, Comedy",
+      "actors": "Don Most, Linda Purl, David Huffman, Jerry Paris"
+    },
+    {
+      "id": 95,
+      "img": "tt0079302",
+      "awards": "N/A",
+      "director": "Brian De Palma",
+      "title": "Home Movies",
+      "genre": "Comedy",
+      "actors": "Nancy Allen, Mary Davenport, Kirk Douglas, Vincent Gardenia"
+    },
+    {
+      "id": 96,
+      "img": "tt0081334",
+      "awards": "1 nomination.",
+      "director": "John Huston",
+      "title": "Phobia",
+      "genre": "Drama, Horror, Thriller",
+      "actors": "Paul Michael Glaser, Susan Hogan, John Colicos, David Bolt"
+    },
+    {
+      "id": 97,
+      "img": "tt0080469",
+      "awards": "1 nomination.",
+      "director": "Brian Gibson",
+      "title": "Breaking Glass",
+      "genre": "Drama, Musical",
+      "actors": "Phil Daniels, Hazel O'Connor, Jon Finch, Jonathan Pryce"
+    }
+  ]
